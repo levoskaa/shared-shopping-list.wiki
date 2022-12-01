@@ -12,7 +12,7 @@ Returns a collection of items with quantities.
 
 ### Resource URL
 
-https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries
+https://shoppy.freeddns.org/api/Groups/19/shopping-list-entries
 
 ### Resource Information
 
@@ -45,5 +45,38 @@ GET https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries?offse
       "quantity": "1 l"
     }
   ]
+}
+```
+
+## Add item to shopping list
+
+Inserts a new item with its quantity into the shopping list.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Example Request
+
+```
+POST https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries
+{
+  "name": "milk",
+  "quantity": "1 l"
+}
+```
+
+### Example Response
+
+```
+{
+  "id": 7,
+  "name": "milk",
+  "quantity": "1 l"
 }
 ```
