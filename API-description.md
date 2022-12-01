@@ -164,3 +164,31 @@ GET https://shoppy.freeddns.org/api/Groups/{groupId}/invite-codes
   "value": "ABC123"
 }
 ```
+
+## Regenerate invite code
+
+Generates a new invite code that replaces the old one. Only the group owner has access to this endpoint.<br/>
+At the moment one invite code per group is allowed.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Groups/{groupId}/invite-codes
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Example Request
+
+```
+POST https://shoppy.freeddns.org/api/Groups/{groupId}/invite-codes
+```
+
+### Example Response
+
+```
+{
+  "value": "QWE456"
+}
+```
