@@ -80,3 +80,36 @@ POST https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries
   "quantity": "1 l"
 }
 ```
+
+## Update item in shopping list
+
+Updates an item with its quantity.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries/{shoppingListEntryId}
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Example Request
+
+```
+PUT https://shoppy.freeddns.org/api/Groups/19/shopping-list-entries/7
+{
+  "name": "bread",
+  "quantity": "0.5 kg"
+}
+```
+
+### Example Response
+
+```
+{
+  "id": 7,
+  "name": "bread",
+  "quantity": "0.5 kg"
+}
+```
