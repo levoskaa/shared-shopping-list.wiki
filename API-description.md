@@ -1,0 +1,49 @@
+# Overview
+
+The following API endpoints can be used to programmatically manage groups and shopping lists.
+
+For details, please see the individual endpoint information within the [API reference](#api-reference) section.
+
+# API reference
+
+## Get shopping list contents
+
+Returns a collection of items with quantities.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Parameters
+
+| Name | Required | Description | Default value | Example |
+|:----:|:--------:|:------------|---------------|:---------:|
+| offset | optional | The starting index of the queried items. | | 100 |
+| pageSize | optional | The number of items to return. | | 20 |
+
+### Example Request
+
+```
+GET https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries?offset=0&pageSize=20
+```
+
+### Example Response
+
+```
+{
+  "offset": 0,
+  "totalItemCount": 1,
+  "items": [
+    {
+      "id": 1,
+      "name": "milk",
+      "quantity": "1 l"
+    }
+  ]
+}
+```
