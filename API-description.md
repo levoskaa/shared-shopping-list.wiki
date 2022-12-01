@@ -29,7 +29,7 @@ Requires authentication?: Yes
 ### Example Request
 
 ```
-GET https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries?offset=0&pageSize=20
+GET https://shoppy.freeddns.org/api/Groups/19/shopping-list-entries?offset=0&pageSize=20
 ```
 
 ### Example Response
@@ -64,7 +64,7 @@ Requires authentication?: Yes
 ### Example Request
 
 ```
-POST https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries
+POST https://shoppy.freeddns.org/api/Groups/19/shopping-list-entries
 {
   "name": "milk",
   "quantity": "1 l"
@@ -135,7 +135,7 @@ DELETE https://shoppy.freeddns.org/api/Groups/19/shopping-list-entries/7
 
 ### Example Response
 
-*No response*
+*No response body*
 
 ## Get invite codes
 
@@ -154,7 +154,7 @@ Requires authentication?: Yes
 ### Example Request
 
 ```
-GET https://shoppy.freeddns.org/api/Groups/{groupId}/invite-codes
+GET https://shoppy.freeddns.org/api/Groups/19/invite-codes
 ```
 
 ### Example Response
@@ -182,7 +182,7 @@ Requires authentication?: Yes
 ### Example Request
 
 ```
-POST https://shoppy.freeddns.org/api/Groups/{groupId}/invite-codes
+POST https://shoppy.freeddns.org/api/Groups/19/invite-codes
 ```
 
 ### Example Response
@@ -192,3 +192,26 @@ POST https://shoppy.freeddns.org/api/Groups/{groupId}/invite-codes
   "value": "QWE456"
 }
 ```
+
+## Join group with invite code
+
+Join an existing group as a member.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Groups/join/{inviteCode}
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Example Request
+
+```
+POST https://shoppy.freeddns.org/api/Groups/join/QWE456
+```
+
+### Example Response
+
+*No response body*
