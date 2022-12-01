@@ -113,3 +113,54 @@ PUT https://shoppy.freeddns.org/api/Groups/19/shopping-list-entries/7
   "quantity": "0.5 kg"
 }
 ```
+
+## Remove item from shopping list
+
+Removes an item.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries/{shoppingListEntryId}
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Example Request
+
+```
+DELETE https://shoppy.freeddns.org/api/Groups/19/shopping-list-entries/7
+```
+
+### Example Response
+
+*No response*
+
+## Get invite codes
+
+Returns a collection of invite codes belonging to the group. Only the group owner has access to this endpoint.<br/>
+At the moment one invite code per group is allowed.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Groups/{groupId}/invite-codes
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Example Request
+
+```
+GET https://shoppy.freeddns.org/api/Groups/{groupId}/invite-codes
+```
+
+### Example Response
+
+```
+{
+  "value": "ABC123"
+}
+```
