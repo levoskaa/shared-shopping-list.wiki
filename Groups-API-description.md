@@ -61,6 +61,12 @@ https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries
 Response formats: JSON<br/>
 Requires authentication?: Yes
 
+### Parameters
+
+|  Name   | Required | Description              | Default value | Example |
+| :-----: | :------: | :----------------------- | ------------- | :-----: |
+| groupId | required | Identifier of the group. |               |   11    |
+
 ### Example Request
 
 ```
@@ -93,6 +99,13 @@ https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries/{shopping
 
 Response formats: JSON<br/>
 Requires authentication?: Yes
+
+### Parameters
+
+|        Name         | Required | Description              | Default value | Example |
+| :-----------------: | :------: | :----------------------- | ------------- | :-----: |
+|       groupId       | required | Identifier of the group. |               |   11    |
+| shoppingListEntryId | required | Identifier of the item.  |               |    3    |
 
 ### Example Request
 
@@ -127,6 +140,13 @@ https://shoppy.freeddns.org/api/Groups/{groupId}/shopping-list-entries/{shopping
 Response formats: JSON<br/>
 Requires authentication?: Yes
 
+### Parameters
+
+|        Name         | Required | Description              | Default value | Example |
+| :-----------------: | :------: | :----------------------- | ------------- | :-----: |
+|       groupId       | required | Identifier of the group. |               |   11    |
+| shoppingListEntryId | required | Identifier of the item.  |               |    3    |
+
 ### Example Request
 
 ```
@@ -150,6 +170,12 @@ https://shoppy.freeddns.org/api/Groups/{groupId}/invite-codes
 
 Response formats: JSON<br/>
 Requires authentication?: Yes
+
+### Parameters
+
+|  Name   | Required | Description              | Default value | Example |
+| :-----: | :------: | :----------------------- | ------------- | :-----: |
+| groupId | required | Identifier of the group. |               |   11    |
 
 ### Example Request
 
@@ -178,6 +204,12 @@ https://shoppy.freeddns.org/api/Groups/{groupId}/invite-codes
 
 Response formats: JSON<br/>
 Requires authentication?: Yes
+
+### Parameters
+
+|  Name   | Required | Description              | Default value | Example |
+| :-----: | :------: | :----------------------- | ------------- | :-----: |
+| groupId | required | Identifier of the group. |               |   11    |
 
 ### Example Request
 
@@ -229,6 +261,12 @@ https://shoppy.freeddns.org/api/Users/{username}/groups
 Response formats: JSON<br/>
 Requires authentication?: Yes
 
+### Parameters
+
+|   Name   | Required | Description                                              | Default value | Example |
+| :------: | :------: | :------------------------------------------------------- | ------------- | :-----: |
+| username | required | Name of the user who will become the owner of the group. |               |   tim   |
+
 ### Example Request
 
 ```
@@ -263,10 +301,11 @@ Requires authentication?: Yes
 
 ### Parameters
 
-|   Name   | Required | Description                              | Default value | Example |
-| :------: | :------: | :--------------------------------------- | ------------- | :-----: |
-|  offset  | optional | The starting index of the queried items. |               |   100   |
-| pageSize | optional | The number of items to return.           |               |   20    |
+|   Name   | Required | Description                                     | Default value | Example |
+| :------: | :------: | :---------------------------------------------- | ------------- | :-----: |
+| username | required | Name of the user whose groups we want to query. |               |   tim   |
+|  offset  | optional | The starting index of the queried items.        |               |   100   |
+| pageSize | optional | The number of items to return.                  |               |   20    |
 
 ### Example Request
 
@@ -303,6 +342,13 @@ https://shoppy.freeddns.org/api/Users/{username}/groups/{groupId}
 Response formats: JSON<br/>
 Requires authentication?: Yes
 
+### Parameters
+
+|   Name   | Required | Description                                | Default value | Example |
+| :------: | :------: | :----------------------------------------- | ------------- | :-----: |
+| username | required | Name of the user who belongs to the group. |               |   tim   |
+| groupId  | required | Identifier of the group.                   |               |   11    |
+
 ### Example Request
 
 ```
@@ -336,6 +382,13 @@ https://shoppy.freeddns.org/api/Users/{username}/groups/{groupId}
 Response formats: JSON<br/>
 Requires authentication?: Yes
 
+### Parameters
+
+|   Name   | Required | Description                                     | Default value | Example |
+| :------: | :------: | :---------------------------------------------- | ------------- | :-----: |
+| username | required | Name of the user who is the owner of the group. |               |   tim   |
+| groupId  | required | Identifier of the group.                        |               |   11    |
+
 ### Example Request
 
 ```
@@ -367,6 +420,13 @@ https://shoppy.freeddns.org/api/Users/{username}/groups/{groupId}
 
 Response formats: JSON<br/>
 Requires authentication?: Yes
+
+### Parameters
+
+|   Name   | Required | Description                                     | Default value | Example |
+| :------: | :------: | :---------------------------------------------- | ------------- | :-----: |
+| username | required | Name of the user who is the owner of the group. |               |   tim   |
+| groupId  | required | Identifier of the group.                        |               |   11    |
 
 ### Example Request
 
