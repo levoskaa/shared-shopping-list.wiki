@@ -10,7 +10,7 @@ For details, please see the individual endpoint information within the [API refe
 
 Returns a collection of items with quantities.
 
-### Resource URL
+#### Resource URL
 
 https://shoppy.freeddns.org/api/Groups/19/shopping-list-entries
 
