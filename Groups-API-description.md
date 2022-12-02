@@ -21,10 +21,10 @@ Requires authentication?: Yes
 
 ### Parameters
 
-| Name | Required | Description | Default value | Example |
-|:----:|:--------:|:------------|---------------|:---------:|
-| offset | optional | The starting index of the queried items. | | 100 |
-| pageSize | optional | The number of items to return. | | 20 |
+|   Name   | Required | Description                              | Default value | Example |
+| :------: | :------: | :--------------------------------------- | ------------- | :-----: |
+|  offset  | optional | The starting index of the queried items. |               |   100   |
+| pageSize | optional | The number of items to return.           |               |   20    |
 
 ### Example Request
 
@@ -135,7 +135,7 @@ DELETE https://shoppy.freeddns.org/api/Groups/19/shopping-list-entries/7
 
 ### Example Response
 
-*No response body*
+_No response body_
 
 ## Get invite codes
 
@@ -214,4 +214,166 @@ POST https://shoppy.freeddns.org/api/Groups/join/QWE456
 
 ### Example Response
 
-*No response body*
+_No response body_
+
+## Create new group
+
+Create a new group and become its owner.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Users/{username}/groups
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Example Request
+
+```
+POST https://shoppy.freeddns.org/api/Users/alice/groups
+{
+  "name": "Friends"
+}
+```
+
+### Example Response
+
+```
+{
+  "id": 20,
+  "name": "Friends",
+  "memberCount": 1
+}
+```
+
+## Get groups of user
+
+Get groups of the specified user.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Users/{username}/groups
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Parameters
+
+|   Name   | Required | Description                              | Default value | Example |
+| :------: | :------: | :--------------------------------------- | ------------- | :-----: |
+|  offset  | optional | The starting index of the queried items. |               |   100   |
+| pageSize | optional | The number of items to return.           |               |   20    |
+
+### Example Request
+
+```
+GET https://shoppy.freeddns.org/api/Users/alice/groups?offset=0&pageSize=10
+```
+
+### Example Response
+
+```
+{
+  "offset": 0,
+  "totalItemCount": 1,
+  "items": [
+    {
+      "id": 20,
+      "name": "Friends",
+      "memberCount": 1
+    }
+  ]
+}
+```
+
+## Get details about group
+
+Get details about the specified group.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Users/{username}/groups/{groupId}
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Example Request
+
+```
+GET https://shoppy.freeddns.org/api/Users/alice/groups/20
+```
+
+### Example Response
+
+```
+{
+  "id": 20,
+  "name": "Friends",
+  "members": [
+    "Alice",
+    "Bob"
+  ],
+  "isOwnedByUser": true
+}
+```
+
+## Update group
+
+Updates the group.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Users/{username}/groups/{groupId}
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Example Request
+
+```
+PUT https://shoppy.freeddns.org/api/Users/alice/groups/20
+{
+  "name": "Family"
+}
+```
+
+### Example Response
+
+```
+{
+  "id": 20,
+  "name": "Family",
+  "memberCount": 4
+}
+```
+
+## Delete group
+
+Deletes the group.
+
+### Resource URL
+
+https://shoppy.freeddns.org/api/Users/{username}/groups/{groupId}
+
+### Resource Information
+
+Response formats: JSON<br/>
+Requires authentication?: Yes
+
+### Example Request
+
+```
+DELETE https://shoppy.freeddns.org/api/Users/alice/groups/20
+```
+
+### Example Response
+
+_No response body_
